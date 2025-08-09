@@ -75,7 +75,7 @@
     "framework-lightning-ln882h": {
       "type": "framework",
       "optional": true,
-      "version": "https://github.com/libretiny-eu/framework-lightning-ln882h",
+      "version": "https://github.com/tcorzo/framework-lightning-ln882h",
       "version_prefix": true,
       "toolchains": {
         "any": "gccarmnoneeabi@~1.100301.0"
